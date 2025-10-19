@@ -1,0 +1,41 @@
+# depslib dependency file v1.0
+1759750242 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 2 - apc\apc 2\addition.c
+	"apc.h"
+
+1759750192 c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 2 - apc\apc 2\apc.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
+1759750349 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 2 - apc\apc 2\division.c
+	"apc.h"
+
+1759750192 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 2 - apc\apc 2\main.c
+	"apc.h"
+
+1759750349 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 2 - apc\apc 2\multiplication.c
+	"apc.h"
+
+1759750349 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 2 - apc\apc 2\subtraction.c
+	"apc.h"
+
+1760514507 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 2 - apc\ds - project 2 - apc(arbitary precision calculator) (dineshkumar r - 25012b_058)\addition.c
+	"apc.h"
+
+1760514507 c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 2 - apc\ds - project 2 - apc(arbitary precision calculator) (dineshkumar r - 25012b_058)\apc.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
+1760514507 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 2 - apc\ds - project 2 - apc(arbitary precision calculator) (dineshkumar r - 25012b_058)\division.c
+	"apc.h"
+
+1760514507 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 2 - apc\ds - project 2 - apc(arbitary precision calculator) (dineshkumar r - 25012b_058)\main.c
+	"apc.h"
+
+1760514507 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 2 - apc\ds - project 2 - apc(arbitary precision calculator) (dineshkumar r - 25012b_058)\multiplication.c
+
+1760514507 source:c:\users\rdine\documents\.emertxe\emertxe projects\data structures projects\project 2 - apc\ds - project 2 - apc(arbitary precision calculator) (dineshkumar r - 25012b_058)\subtraction.c
+
