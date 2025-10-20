@@ -64,22 +64,34 @@ void print_list(Dlist *head)
     }
 
     /* Handle negative numbers */
-    if (head->data < 0)
+    int is_negative = 0;
+    if (head->data < 0 && head->data != -1) /* -1 is our decimal point marker */
     {
         printf("-");
+        is_negative = 1;
         head->data = -head->data;  // Temporarily make positive for printing
     }
 
     Dlist *temp = head;
     while (temp != NULL)
     {
-        printf("%d", temp->data);
+        if (temp->data == -1)
+        {
+            printf(".");
+        }
+        else
+        {
+            printf("%d", temp->data);
+        }
         temp = temp->next;
     }
     printf("\n");
 
     /* Restore negative sign if needed */
-    if (head->data > 0 && head == head) {} // Dummy condition to avoid warning
+    if (is_negative)
+    {
+        head->data = -head->data;
+    }
 }
 
 /* Free memory allocated for linked list */
