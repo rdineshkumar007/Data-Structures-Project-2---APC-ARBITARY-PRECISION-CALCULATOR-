@@ -31,5 +31,6 @@ void print_list(Dlist *head);
 void delete_list(Dlist **head, Dlist **tail);
 int compare_lists(Dlist *head1, Dlist *head2);
 int is_zero(Dlist *head);
+int insert_at_last(Dlist **head, Dlist **tail, int data);
 
 #endif

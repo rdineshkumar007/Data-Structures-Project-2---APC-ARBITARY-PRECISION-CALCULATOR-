@@ -63,35 +63,37 @@ void print_list(Dlist *head)
         return;
     }
 
-    /* Handle negative numbers */
-    int is_negative = 0;
-    if (head->data < 0 && head->data != -1) /* -1 is our decimal point marker */
+    /* Handle negative numbers WITHOUT modifying data */
+    if (head->data < 0 && head->data != -1) /* -1 is decimal point */
     {
         printf("-");
-        is_negative = 1;
-        head->data = -head->data;  // Temporarily make positive for printing
-    }
+        printf("%d", -(head->data));  /* Print absolute value without changing stored data */
 
-    Dlist *temp = head;
-    while (temp != NULL)
+        /* Print remaining digits */
+        Dlist *temp = head->next;
+        while (temp != NULL)
+        {
+            if (temp->data == -1)
+                printf(".");
+            else
+                printf("%d", temp->data);
+            temp = temp->next;
+        }
+    }
+    else
     {
-        if (temp->data == -1)
+        /* Print all digits handling decimal points */
+        Dlist *temp = head;
+        while (temp != NULL)
         {
-            printf(".");
+            if (temp->data == -1)
+                printf(".");
+            else
+                printf("%d", temp->data);
+            temp = temp->next;
         }
-        else
-        {
-            printf("%d", temp->data);
-        }
-        temp = temp->next;
     }
     printf("\n");
-
-    /* Restore negative sign if needed */
-    if (is_negative)
-    {
-        head->data = -head->data;
-    }
 }
 
 /* Free memory allocated for linked list */

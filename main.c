@@ -78,7 +78,7 @@ int main(int argc, char *argv[])
             result = FAILURE;
     }
 
-    if (result == SUCCESS)
+    if(result == SUCCESS)
     {
         print_list(headR);
     }
